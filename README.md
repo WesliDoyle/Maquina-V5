@@ -168,3 +168,6 @@ drive.mount('/content/drive')
 Hecho con ❤️ para la comunidad gamer
 
 </div>
+
+
+> Made with ❤️
