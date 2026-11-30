@@ -171,3 +171,10 @@ Hecho con ❤️ para la comunidad gamer
 
 
 > Made with ❤️
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
